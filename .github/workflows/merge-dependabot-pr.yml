@@ -25,8 +25,8 @@ jobs:
                       const twoDays = 2 * 24 * 60 * 60 * 1000
                       return prCreated.getTime() < Date.now() - twoDays
                     }
-                    const oneWeek = 7 * 24 * 60 * 60 * 1000
-                    return prCreated.getTime() < Date.now() - oneWeek
+                    const threeDays = 3 * 24 * 60 * 60 * 1000
+                    return prCreated.getTime() < Date.now() - threeDays
                 })
                 .map((it) => {
                     return {
